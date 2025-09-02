@@ -31,8 +31,89 @@
         </div>
         
     </section>
-<?php include 'header.php'?>
-<?php include 'carousel.php'?>
+<style>
+  .navbar-light .navbar-nav .nav-link {
+  
+    text-indent: 30px;
+  }
+</style>
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container">
+    <img src="img/logo.png" alt="loaded">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" >
+            Tranding Cakes
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Blue Berry</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Straw Berry</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Vennila</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Customize Cakes
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a class="dropdown-item" href="#">Black Current</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Chocolate Cake</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Mango Cake</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Contact</a>
+        </li>
+        
+      </ul>
+      <form class="d-flex">
+        
+        <button class="btn btn-outline-success" type="submit">Register</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+<div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="img/carousel1.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carousel2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carousel3.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="img/carousel4.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
 
 <section class="pt-5">
 <div class="container">
@@ -161,7 +242,120 @@
 
 </section>
 
-<?php include 'cards.php'?>
+<style>
+    .card-body a{
+        text-decoration: none;
+        color: darkmagenta;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 22px;
+    }
+    .butter {
+       text-decoration: none;
+        color: darkmagenta;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        font-size: 20px;
+    }
+    .card{
+        text-align: center;
+    }
+/* 
+    @media only screen and (max-width:480px) {
+        .cake_name {
+            display: flex;
+            justify-content: center;
+            padding-bottom: 20px;
+        }
+    } */
+</style>
+<section class="pt-5">
+<div class="container">
+    <div class="row">
+        <div class="col-md-12">
+             <div class="row">
+                        <div class="col-md-3 cake_name">
+                            <div class="card" style="width: 15rem;">
+                                <img src="img/cardapple.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <a href="#">APPLE CAKE</a>
+                                </div>
+                            </div>
+                        </div>
+
+                  <div class="col-md-3  cake_name">
+                        <div class="card" style="width: 15rem;">
+                            <img src="img/cardpineapple.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <a href="#">PINEAPPLE CAKE</a>
+                                </div>
+                        </div>
+                  </div>
+
+                  <div class="col-md-3  cake_name">
+                        <div class="card" style="width: 15rem;">
+                            <img src="img/cardblueberry.jpg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <a href="#">BLUEBERRY CAKE</a>
+                                </div>
+                        </div>
+                  </div>
+
+                  <div class="col-md-3  cake_name">
+                        <div class="card" style="width: 15rem;">
+                            <img src="img/cardstrawberry.jpeg" class="card-img-top" alt="...">
+                                <div class="card-body">
+                                    <a href="#">STRAWBERRY CAKE</a>
+                                </div>
+                        </div>
+                  </div>
+            </div>
+        </div>
+    </div>
+<!-- 2nd row starts -->
+                <div class="row pt-5">
+                    <div class="col-md-12">
+                        <div class="row">
+                            <div class="col-md-3  cake_name">
+                                <div class="card" style="width: 15rem;">
+                                    <img src="img/cardbutterscotch.jpg" class="card-img-top" alt="...">
+                                        <div>
+                                            <a href="#" class="butter">BUTTERSCOTCH <br><span>CAKE</span></a>
+                                        </div>
+                                </div>
+                            </div>
+
+                                <div class="col-md-3 cake_name">
+                                        <div class="card" style="width: 15rem;">
+                                            <img src="img/cardhocolate.jpg" class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <a href="#">CHOCOLATE CAKE</a>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <div class="col-md-3 cake_name">
+                                        <div class="card" style="width: 15rem;">
+                                            <img src="img/cardblack.jpg" class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <a href="#" class="butter">BLACKFOREST CAKE</a>
+                                                </div>
+                                        </div>
+                                </div>
+
+                                <div class="col-md-3 cake_name">
+                                        <div class="card" style="width: 15rem;">
+                                            <img src="img/cardwhite.jpg" class="card-img-top" alt="...">
+                                                <div class="card-body">
+                                                    <a href="#">WHITEFOREST CAKE</a>
+                                                </div>
+                                        </div>
+                                </div>
+                        </div>
+                    </div>
+                </div>
+</div>
+</section>
+
+
 
 <hr>
 
