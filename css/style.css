@@ -1,0 +1,46 @@
+ .bg-pink{
+        background-color: pink;
+        height: 50px;
+    }
+    .num{
+        position: relative;
+        right: 30px;
+        top: 10px;
+        color: darkmagenta;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    }
+    .on_time{
+        font-size: 20px;
+        text-align: center;
+    }
+    .text_color{
+        color: green;
+    }
+    .text_color1{
+        color: maroon;
+    }
+    .button_indent{
+        text-indent: 150px;
+    }
+    .bg-tab{
+        background-color: pink;
+    }
+    .nav-pills .nav-link.active{
+            background-color: #dc3545;
+            color: white;
+    }
+    .nav-link{
+         color: #dc3545; 
+    }
+    #whatsapp_logo img{
+       
+        width: 60px;
+        height: 60px;
+        position: fixed;
+       bottom: 30px;
+       left: 20px;
+    }
+    .cakes{
+        text-align: center;
+        padding-top: 20px;
+    }
