@@ -36,6 +36,35 @@
   
     text-indent: 30px;
   }
+
+  .benifits{
+    font-size: 14px;
+    text-align: justify;
+    padding-left: 30px;
+    padding-top: 10px;
+  }
+  .box p{
+    font-size: 14px;
+    text-align: justify;
+    padding: 7px 12px;
+  }
+  .benifits_h1{
+    color: rgb(253, 24, 253);
+  }
+  .potential{
+    color: rgb(248, 131, 151);
+  }
+  .energypara{
+    color: rgb(17, 53, 8);
+  }
+  .footer{
+    background-color:rgb(250, 136, 155) ;
+    width: 100%;
+    height: 400px;
+  }
+  .we{
+    color: darkmagenta;
+  }
 </style>
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
   <div class="container">
@@ -355,43 +384,122 @@
 </div>
 </section>
 
-
-
-<hr>
-
 <section>
     <div class="pt-5">
-    <div class="conatiner">
+    <div class="container">
         <div class="row">
             <div class="col-md-12">
+                <h1 class="benifits_h1">Cake Benifits</h1>
                 While cakes are not considered a health food, some types can offer benefits like a quick energy boost from carbohydrates, improved mood and stress reduction through endorphin production, and potential digestive benefits and fiber intake from fruit-based cakes. Cakes with ingredients like nuts, milk, and eggs can also provide protein, calcium, vitamins, and minerals, while chocolate cakes may offer flavonoids and contribute to heart health in moderation. 
             </div>
         </div>
 
-            <h3>Potential Benefits</h3>
+<hr>
 
+        <h3 class="pt-3 potential">Potential Benefits</h3>
+        <div class="row">
+            <!-- this is col method
+             <div class="col-md-4 pt-3">
+                <div class="card w-35">
+                    <div class="row">
+                         <div class="col-md-12">
+                              <div class="row px-3">
+                                   <div class="col-md-3 pt-3">
+                                        <img src="img/energy1.jpg" alt="Loaded">
+                                   </div>
+                                   <div class="col-md-9 benifits">
+                                        <p>Cakes are a good source of carbohydrates from ingredients like flour and sugar, which provide a quick and easy source of energy for the body and brain.</p>
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+                </div>
+            </div> -->
 
-        <div  class="row">
-            <div class="col-md-12">
-                <div class="row">
-                    <div class="col-md-4">
-                         <h4>Energy Boost:</h4>
-                                <p>The carbohydrates in cake, derived from sugar and flour, provide a quick source of energy for the brain, muscles, and body.</p> 
+            <!-- this is d-flex method -->
+            <div class="col-md-4">
+                <div class="card w-35">
+                   <div class="box d-flex">
+                        <img src="img/energy1.jpg" class="img-fluid p-3" alt="Loaded">
+                        <p class="pt-3 energypara">Cakes are a good source of carbohydrates from ingredients like flour and sugar, which provide a quick and easy energy for the body and brain.</p>
+                   </div>
+                </div>
+            </div>
+
+             <div class="col-md-4">
+                <div class="card w-35">
+                   <div class="box d-flex">
+                        <img src="img/energy2.jpg" class="img-fluid p-3" alt="Loaded">
+                        <p class="pt-3 energypara">Cakes are the carbohydrates in cake, derived from sugar and flour, provide a quick source of energy for the brain, muscles, and body.</p>
+                   </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card w-35">
+                   <div class="box d-flex">
+                        <img src="img/energy3.jpg" class="img-fluid p-3" alt="Loaded">
+                        <p class="pt-3 energypara">Other ingredients in cakes, such as fruits, milk, and eggs, contribute additional nutrients like fiber for digestion, and calcium for bones. </p>
+                   </div>
+                </div>
+            </div>
+     </div>
+</div>
+</section>
+
+<hr>
+<section>
+   <div class="footer">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="container">
+                <div class="row pt-5">
+                <div class="col-md-4">
+                    <img src="img/logo.png" class="d-flex pb-5" alt="Loaded">
+                    <div class="pt-3">
+                            <div> <b>E-Mail ID  </b> : cakeshop@gmail.com</div>
+                            <div> <b>Mobile     </b> : +91 12345 12345</div>
+                            <div> <b>Tel        </b> : 0422 123 1234</div>
                     </div>
-                    <div class="col-md-4">
-                                 <h4>Energy Boost:</h4>
-                                <p>The carbohydrates in cake, derived from sugar and flour, provide a quick source of energy for the brain, muscles, and body.</p> 
-                    </div>
-                    <div class="col-md-4">
-                               <h4>Energy Boost:</h4>
-                                <p>The carbohydrates in cake, derived from sugar and flour, provide a quick source of energy for the brain, muscles, and body.</p> 
-                    </div>
+                     <img src="img/WhatsApp_icon.png" class="pt-4 pe-2" alt="Loaded"> 
+                     <img src="img/insta_icon.png" class="pt-4 pe-2" alt="Loaded">
+                     <img src="img/gmail_icon.png" class="pt-4 pe-2" alt="Loaded">
+                     <img src="img/twitter_icon.png" class="pt-4" alt="Loaded">
+                                        
+                </div>
+
+                <div class="col-md-4">
+                    <h3 class="p-3 pb-4 we">We are Available Places :</h3>
+                     <table class="table">
+                        <tr>
+                            <td>Coimbatore</td>
+                        </tr> 
+                        <tr>
+                            <td>Thrichy</td>
+                        </tr> 
+                        <tr>
+                            <td>Udumalapet</td>
+                        </tr>
+                        <tr>
+                            <td>Madurai</td>
+                        </tr>
+                        <tr>
+                            <td>Dindigul</td>
+                        </tr>                       
+                    </table>
+
+                </div>
+
+                <div class="col-md-4">
+                  <h5 class="p-3 pb-4">Location</h5>
+                  <iframe class="pt-4" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.317049547399!2d76.9649081!3d11.0148219!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba858555b7765ad%3A0x47bcccbafe4d316c!2sSENTHIL%20KUMAR%20THEATRE!5e0!3m2!1sen!2sin!4v1756809420243!5m2!1sen!2sin" width="400" height="230" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                 </div>
             </div>
         </div>
     </div>
-</div>
+   </div>
 </section>
+
 
 <section id="whatsapp_logo">
     <div class="fixed-bottom">
